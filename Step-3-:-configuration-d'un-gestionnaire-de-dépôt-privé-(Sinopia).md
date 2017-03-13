@@ -13,9 +13,14 @@ Exécuter la commande suivante :
 Exécuter la commande suivante :
 > sinopia
 
-## 2- Configurer Npm : 
+## 3- Configurer Npm : 
 Afin que Npm aille chercher ses dépendances dans le dépôt Sinopia et il faut le configurer en exécutant la commande : 
 > npm set registry http://localhost:4873/  
  
 Dans le cas d'un dépôt installé sur une autre machine (avec l'IP 192.168.0.40 par exemple):
 > npm set registry http://192.168.0.40:4873/
+
+Rajouter dans package.json le bloc suivant : 
+>   "publishConfig": {  
+>    "registry": "http://localhost:4873"  
+>  },
