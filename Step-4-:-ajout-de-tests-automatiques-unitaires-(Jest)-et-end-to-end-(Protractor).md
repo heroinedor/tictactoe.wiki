@@ -76,4 +76,10 @@ On peut jouer cette fois-ci un test e2e propre à notre projet. pour cela il fau
 
 L'exécution de ce test devrait lancer dans chrome le site du projet et jouer une partie gagnante pour le joueur 'X'.
 
-## 3- Configurer Npm pour lancer le tout en 1 seule commande : 
+## 3- Configurer Npm pour lancer tous les tests en 1 commande :  
+Pour plus de simplicité à l'exécution et afin que tout se passe bien à l'étape de la chaîne d'intégration continue, il faut que ces tests soient tous lancés en une seule ligne de commande.
+Pour cela, le projet utilisera la commande npm-run-all permettant de lancer simultanément plusieurs commande npm.
+Remplacer le fichier package.json par ce [nouveau fichier](https://github.com/heroinedor/tictactoe/blob/9f04f1fa4a2019fd429c25208b6bd28875244763/package.json)
+
+Maintenant l'intégralité des tests du projet peuvent être lancés via la commande : 
+> npm run test:e2e
