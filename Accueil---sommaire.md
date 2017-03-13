@@ -8,4 +8,8 @@ Les différentes étapes de ce projet se déroulent sous forme d'exercices afin 
 * la configuration d'un outil de contrôle de la qualité de code (Eslint)
 * la configuration d'une chaîne d'intégration continue (TravisCI)
 
+
+***
+
+
 Une fois que tous les fonctionnalités des différents outils abordés ici seront comprises, il sera beaucoup plus rapide de générer un projet complet en utilisant le template de code [create-react-app](https://github.com/facebookincubator/create-react-app)
