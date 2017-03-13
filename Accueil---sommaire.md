@@ -1,5 +1,5 @@
-Ce projet est à but pédagogique et permet de comprendre l'utilité et le fonctionnement de l'industrialisation des développements.
-Le [point de départ](https://github.com/heroinedor/tictactoe/wiki/Step-0-:-R%C3%A9cup%C3%A9ration-des-sources-et-installation-en-local) est un projet JavaScript basique tiré du tutoriel React ( https://facebook.github.io/react/tutorial/tutorial.html ).
+Ce projet est à but pédagogique et permet de comprendre l'utilité et le fonctionnement de l'industrialisation des développements.  
+Le [point de départ](https://github.com/heroinedor/tictactoe/wiki/Step-0-:-R%C3%A9cup%C3%A9ration-des-sources-et-installation-en-local) est un projet JavaScript basique tiré du tutoriel React ( https://facebook.github.io/react/tutorial/tutorial.html ).  
 Les différentes étapes de ce projet se déroulent sous forme d'exercices afin de faire passer le script React de départ d'un état basique à un état industrialisé via :  
 * [l'ajout d'un outil de build (Webpack)](https://github.com/heroinedor/tictactoe/wiki/Step-1-:-ajout-d'un-outil-de-build-(Webpack)) 
 * [l'ajout d'un gestionnaire de configuration (Git)](https://github.com/heroinedor/tictactoe/wiki/Step-2-:-ajout-d'un-gestionnaire-de-configuration-(Git))
