@@ -6,7 +6,7 @@ Les différentes étapes de ce projet se déroulent sous forme d'exercices afin 
 * [la configuration d'un gestionnaire de dépôt privé (Sinopia)](https://github.com/heroinedor/tictactoe/wiki/Step-3-:-configuration-d'un-gestionnaire-de-d%C3%A9p%C3%B4t-priv%C3%A9-(Sinopia))
 * [l'ajout de tests automatiques unitaires (Jest) et e2e (Protractor) ](https://github.com/heroinedor/tictactoe/wiki/Step-4-:-ajout-de-tests-automatiques-unitaires-(Jest)-et-e2e-(Protractor))
 * [la configuration d'un outil de contrôle de la qualité de code (Eslint)](https://github.com/heroinedor/tictactoe/wiki/Step-5-:-configuration-d'un-outil-de-contr%C3%B4le-de-la-qualit%C3%A9-de-code-(Eslint))
-* la configuration d'une chaîne d'intégration continue (TravisCI)
+* [la configuration d'une chaîne d'intégration continue (TravisCI)](https://github.com/heroinedor/tictactoe/wiki/Step-6-:-configuration-d'une-cha%C3%AEne-d'int%C3%A9gration-continue-(TravisCI))
 
 
 ***
