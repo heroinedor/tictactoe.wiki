@@ -18,7 +18,7 @@ Ajouter à la racine du projet, un fichier package.json comme [celui-ci](https:/
 L'installation de NPM suppose que NodeJS est déjà installé sur la machine. La création du fichier package.json peut s'appuyer sur le site https://docs.npmjs.com/getting-started/using-a-package.json
 
 ## 3- Rajouter le support de Webpack :  
-Ajouter à la racine du projet, un fichier webpack.config.js  comme [celui-ci](https://github.com/heroinedor/tictactoe/commit/c9be409fdf9f98660e2011461b28e728cb4f75b3#diff-b9cfc7f2cdf78a7f4b91a753d10865a2)
+Ajouter à la racine du projet, un fichier webpack.config.js  comme [celui-ci](https://github.com/heroinedor/tictactoe/commit/c9be409fdf9f98660e2011461b28e728cb4f75b3#diff-b9cfc7f2cdf78a7f4b91a753d10865a2)  
 NB : la version utilisée ici est Webpack 1.14, actuellement dépréciée. Nous passerons à Webpack 2 dans une prochaine étape.
 
 L'installation de Webpack 1 peut aussi se faire en s'appuyant sur le site
