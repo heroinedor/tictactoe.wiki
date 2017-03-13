@@ -17,5 +17,11 @@ Il faut pour cela :
 - se rendre sur la page de son profil : https://travis-ci.org/profile/my-profile
 - sélectionner sur cette page le projet sur lequel on veut brancher l'intégration continue
 
-## 1- Configuration de l'intégration continue
-Fichier	.travis.yml
+## 1- Configuration basique de l'intégration continue
+L'exécution de l'intégration continue est conditionnée par la présence d'un fichier .travis.yml à la racine du projet.
+
+La configuration de ce fichier s'appuiera sur la page dédiée aux [projets en JavaScript](https://docs.travis-ci.com/user/languages/javascript-with-nodejs/)
+La première version de cette configuration est basée sur un [fichier très simple](https://github.com/heroinedor/tictactoe/blob/966a37fb24743e1286b384644efb85f3c020cea5/.travis.yml).
+
+Une fois le projet configuré, chaque nouveau push sur une des branches git déclenchera automatiquement un build suivi des tests unitaires sur TravisCI.
+
