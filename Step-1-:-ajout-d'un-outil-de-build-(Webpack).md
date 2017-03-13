@@ -4,9 +4,10 @@ Cette étape consiste à installer l'outil de build Webpack.
 Pour cela, suivre les étapes suivantes :
  
 ## 1- Séparer le code en 3 fichiers :  
-le HTML dans index.html
-le CSS dans style.css
-et le JavaScript dans app.js
+- le HTML dans index.html
+- le CSS dans style.css
+- et le JavaScript dans app.js  
+
 Vérifier que le jeu fonctionne toujours en ouvrant index.html.
 
 La solution peut être trouvée [ici](https://github.com/heroinedor/tictactoe/tree/32110771ea5772f3253177cace636a4eb238edfa/src)
