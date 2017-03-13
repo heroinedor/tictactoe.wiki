@@ -48,13 +48,32 @@ Pour cela, s'appuyer sur ces [2 fichiers source](https://github.com/heroinedor/t
 Le test que l'on obtient est celui décrit [sur le site de protractor](http://www.protractortest.org/#/) et est exécutable en lançant la commande :  
 > protractor src/e2e/protractor.conf.js
 
+Dans le cadre du projet, il n'est pas pertinent, mais a le mérite de tester la configuration de protractor.
+
 ## 3- Développer des tests propres au projet :  
 L'exécution de tests e2e sur le projet nécessite au préalable que le fichier index.html soit servi par un serveur HTTP et non plus simple interrogé depuis le filesystem.  
 Pour cela il faut utiliser le serveur de dev webpack-dev-server.
 On en profitera pour passer la version de webpack en version 2.2.X.
 
-En modifiant la configuration et le contenu de ces fichiers par ces [2 autres fichiers source](https://github.com/heroinedor/tictactoe/tree/ece3e01e60f6cea11f74001f42ddcb86cb183545/src/e2e), on peut jouer cette fois-ci un test e2e propre à notre projet. IL nécessite cependant
+- montée de version de webpack et mise en place de webpack-dev-server:  
+le webpack-dev-server sert les fichiers présents à la racine d'un répertoire.  
+Pour faciliter sa configuration, récupérer les fichiers suivants : 
+    - [webpack.config.js](https://github.com/heroinedor/tictactoe/blob/573d30ea8601ffe7f20c63c4b5e662bd062331d2/webpack.config.js)
+    - [package.json](https://github.com/heroinedor/tictactoe/blob/573d30ea8601ffe7f20c63c4b5e662bd062331d2/package.json) (surtout la partie "devDependencies")
+    - [index.html](https://github.com/heroinedor/tictactoe/blob/d0c5b9fba181e542a433a6f09974f952d910880c/src/index.html) (surtout la partie 'script src="app.bundle.js" type="text/javascript"' )
 
+- modification des scripts de tests e2e:
+maintenant que web-pack-dev-server est opérationnel, modifier les 2 scripts e2e (protractor.conf.js et todo-spec.js) en les remplaçant par ces [2 fichiers source](https://github.com/heroinedor/tictactoe/tree/ece3e01e60f6cea11f74001f42ddcb86cb183545/src/e2e).
+On peut jouer cette fois-ci un test e2e propre à notre projet. pour cela il faut lancer les commandes suivantes : 
+  - dans un premier terminal, lancer :  
+> webdriver-manager start
 
+  - dans un seconde terminal, lancer :  
+> webpack-dev-server
+
+  - dans un troisième terminale, lancer :  
+> protractor src/e2e/protractor.conf.js
+
+L'exécution de ce test devrait lancer dans chrome le site du projet et jouer une partie gagnante pour le joueur 'X'.
 
 ## 3- Configurer Npm pour lancer le tout en 1 seule commande : 
