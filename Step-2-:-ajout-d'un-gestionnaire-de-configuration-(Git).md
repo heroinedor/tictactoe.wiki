@@ -4,7 +4,7 @@ Cette étape consiste à installer enregistrer le code créé dans un gestionnai
 Pour cela, suivre les étapes suivantes :
  
 ## 1- Installer Git sur la machine : 
-Installer Git sur la machine en se basant sur [le site de Git](https://git-scm.com/download)
+Installer Git sur la machine en se basant sur [le site de Git](https://git-scm.com/download).
 Un [client Git graphique](https://git-scm.com/downloads/guis) (SourceTree, Git Extensions, ...) peut aussi être installé en plus pour naviguer plus aisément dans le code.  
 Pour plus de détails sur l'installation de Git, se reporter aux chapîtres de la documentation sur [l'installation](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) et [la configuration](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup).
 
