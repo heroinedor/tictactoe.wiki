@@ -12,4 +12,4 @@ Les différentes étapes de ce projet se déroulent sous forme d'exercices afin 
 ***
 
 
-Une fois que tous les fonctionnalités des différents outils abordés ici seront comprises, il sera beaucoup plus rapide de générer un projet complet en utilisant le template de code [create-react-app](https://github.com/facebookincubator/create-react-app)
+Une fois que tous les fonctionnalités des différents outils abordés ici sont comprises, il est beaucoup plus rapide de générer un projet complet en utilisant le template de code [create-react-app](https://github.com/facebookincubator/create-react-app)
