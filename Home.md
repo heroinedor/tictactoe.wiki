@@ -1,0 +1,9 @@
+Ce projet est à but pédagogique et permet de comprendre l'utilité et le fonctionnement de l'industrialisation des développements.
+Le point de départ est un projet JavaScript basique tiré du tutoriel React ( https://facebook.github.io/react/tutorial/tutorial.html ).
+Les différentes étapes de ce projet se déroulent sous forme d'exercices afin de faire passer le script React de départ d'un état basique à un état industrialisé via l'ajout de: 
+- l'ajout d'un outil de build (Webpack)
+- l'ajout d'un gestionnaire de configuration (Git)
+- la configuration d'un gestionnaire de dépôt privé (Sinopia)
+- l'ajout de tests automatiques unitaires (Jest) et e2e (Protractor)
+- la configuraiton d'un outil de contrôle de la qualité de code (Eslint)
+- la configuration d'une chaîne d'intégration continue (TravisCI)
