@@ -1,4 +1,4 @@
-[Step 1](https://github.com/heroinedor/tictactoe/wiki/Step-1-:-ajout-d'un-outil-de-build-(Webpack)) ou se baser sur [ces sources](http://www.pipobimbo.info/blog/wp-content/uploads/2017/03/Step-1-Webpack-installed.zip)
+Reprendre les sources issues du [Step 1](https://github.com/heroinedor/tictactoe/wiki/Step-1-:-ajout-d'un-outil-de-build-(Webpack)) ou se baser sur [ces sources](http://www.pipobimbo.info/blog/wp-content/uploads/2017/03/Step-1-Webpack-installed.zip)
 
 Cette étape consiste à installer enregistrer le code créé dans un gestionnaire de configuration (Git).
 Pour cela, suivre les étapes suivantes :
